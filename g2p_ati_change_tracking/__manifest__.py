@@ -5,7 +5,7 @@
     "license": "",
     "website": "https://github.com/OpenG2P",
     "category": "Tools",
-    "depends": ["base"],
+    "depends": ["base", "g2p_ati"],
     "data": [
         "security/res_groups.xml",
         "security/ir.model.access.csv",
